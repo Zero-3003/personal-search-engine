@@ -1,0 +1,698 @@
+/* =========================================================
+   PERSONAL SEARCH ENGINE
+   COMPLETE STYLE.CSS
+   ========================================================= */
+
+
+/* =========================================================
+   BASIC RESET
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f4f7f6;
+
+    color: #222;
+
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+   ========================================================= */
+
+.container {
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 35px 0 60px;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.header {
+    text-align: center;
+
+    background: white;
+
+    padding: 35px 25px;
+
+    margin-bottom: 25px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+.header h1 {
+    font-size: 38px;
+
+    color: #276b5b;
+
+    margin-bottom: 12px;
+}
+
+
+.header p {
+    font-size: 17px;
+
+    color: #666;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.card {
+    background: white;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+
+.card h2 {
+    font-size: 27px;
+
+    color: #276b5b;
+
+    margin-bottom: 12px;
+}
+
+
+.card > p {
+    color: #555;
+
+    margin-bottom: 20px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   UPLOAD SECTION
+   ========================================================= */
+
+.upload-row {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+input[type="file"] {
+    flex: 1;
+
+    min-width: 250px;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+
+    background: #fafafa;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   SEARCH SECTION
+   ========================================================= */
+
+.search-row {
+    display: flex;
+
+    gap: 12px;
+
+    width: 100%;
+}
+
+
+#searchInput {
+    flex: 1;
+
+    padding: 15px 17px;
+
+    font-size: 16px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+
+#searchInput:focus {
+    border-color: #276b5b;
+
+    box-shadow:
+        0 0 0 2px rgba(39, 107, 91, 0.12);
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.primary-button {
+    background: #276b5b;
+
+    color: white;
+
+    border: none;
+
+    padding: 13px 24px;
+
+    border-radius: 7px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s,
+        transform 0.1s;
+}
+
+
+.primary-button:hover {
+    background: #1f584b;
+}
+
+
+.primary-button:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================================================
+   UPLOAD MESSAGE
+   ========================================================= */
+
+.message {
+    margin-top: 15px;
+
+    color: #276b5b;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   UPLOADED NOTES
+   ========================================================= */
+
+.uploaded-notes {
+    margin-top: 15px;
+}
+
+
+.document-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px 18px;
+
+    margin-bottom: 10px;
+
+    background: #f1f7f5;
+
+    border-left: 4px solid #276b5b;
+
+    border-radius: 7px;
+}
+
+
+.document-item strong {
+    color: #333;
+
+    font-size: 16px;
+}
+
+
+.document-item span {
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   SEARCH RESULTS
+   ========================================================= */
+
+.search-results {
+    margin-top: 15px;
+}
+
+
+.result-card {
+    background: #f1f7f5;
+
+    border-left: 5px solid #276b5b;
+
+    padding: 22px;
+
+    margin-bottom: 20px;
+
+    border-radius: 8px;
+
+    transition:
+        transform 0.15s,
+        box-shadow 0.15s;
+}
+
+
+.result-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.result-card h3 {
+    margin-top: 0;
+
+    margin-bottom: 15px;
+
+    color: #222;
+
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   RELEVANCE SCORE
+   ========================================================= */
+
+.score {
+    color: #276b5b;
+
+    margin-bottom: 15px;
+
+    font-size: 15px;
+}
+
+
+.score strong {
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   RELEVANT CONTENT
+   ========================================================= */
+
+.relevant-content {
+    margin-top: 15px;
+
+    line-height: 1.6;
+
+    color: #444;
+}
+
+
+.relevant-content > strong {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #276b5b;
+}
+
+
+.relevant-content p {
+    background: white;
+
+    padding: 16px;
+
+    border-radius: 6px;
+
+    border: 1px solid #e2e8e5;
+
+    line-height: 1.7;
+
+    color: #444;
+
+    white-space: pre-wrap;
+}
+
+
+/* =========================================================
+   VIEW FULL NOTE BUTTON
+   ========================================================= */
+
+.view-button {
+    background: #276b5b;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 18px;
+
+    margin-top: 18px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: background 0.2s;
+}
+
+
+.view-button:hover {
+    background: #1f584b;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.loading {
+    padding: 20px;
+
+    text-align: center;
+
+    color: #666;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   NO RESULTS
+   ========================================================= */
+
+.no-results {
+    padding: 25px;
+
+    text-align: center;
+
+    background: #f8faf9;
+
+    border-radius: 8px;
+
+    border: 1px solid #e1e7e4;
+}
+
+
+.no-results h3 {
+    color: #276b5b;
+
+    margin-bottom: 8px;
+}
+
+
+.no-results p {
+    color: #666;
+}
+
+
+/* =========================================================
+   NORMAL PARAGRAPHS
+   ========================================================= */
+
+.card p {
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   FILE INPUT BUTTON
+   ========================================================= */
+
+input[type="file"]::file-selector-button {
+    background: #276b5b;
+
+    color: white;
+
+    border: none;
+
+    padding: 9px 14px;
+
+    margin-right: 10px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+
+input[type="file"]::file-selector-button:hover {
+    background: #1f584b;
+}
+
+
+/* =========================================================
+   FULL DOCUMENT PAGE
+   ========================================================= */
+
+.document {
+    max-width: 900px;
+
+    margin: 40px auto;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+.document h1 {
+    color: #276b5b;
+
+    margin-bottom: 30px;
+
+    font-size: 30px;
+}
+
+
+.document .content {
+    white-space: pre-wrap;
+
+    line-height: 1.8;
+
+    color: #333;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+
+::-webkit-scrollbar-thumb {
+    background: #276b5b;
+
+    border-radius: 10px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+    background: #1f584b;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN - TABLET
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 94%;
+
+        padding-top: 20px;
+    }
+
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+
+    .header p {
+        font-size: 15px;
+    }
+
+
+    .card {
+        padding: 22px;
+    }
+
+
+    .card h2 {
+        font-size: 23px;
+    }
+
+
+    .search-row {
+        flex-direction: column;
+    }
+
+
+    #searchInput {
+        width: 100%;
+    }
+
+
+    #searchButton {
+        width: 100%;
+    }
+
+
+    .upload-row {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    input[type="file"] {
+        width: 100%;
+    }
+
+
+    .upload-row .primary-button {
+        width: 100%;
+    }
+
+
+    .document-item {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 7px;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN - MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 95%;
+
+        padding-top: 15px;
+    }
+
+
+    .header {
+        padding: 25px 18px;
+    }
+
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+
+    .header p {
+        font-size: 14px;
+    }
+
+
+    .card {
+        padding: 18px;
+
+        border-radius: 9px;
+    }
+
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+
+    .result-card {
+        padding: 16px;
+    }
+
+
+    .result-card h3 {
+        font-size: 18px;
+    }
+
+
+    .relevant-content p {
+        padding: 12px;
+
+        font-size: 14px;
+    }
+
+
+    .view-button {
+        width: 100%;
+    }
+
+}

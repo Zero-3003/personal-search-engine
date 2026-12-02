@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Personal Search Engine
+    </title>
+
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for(
+            'static',
+            filename='style.css'
+        ) }}"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================================
+         MAIN CONTAINER
+         ================================================= -->
+
+    <div class="container">
+
+
+        <!-- =================================================
+             HEADER
+             ================================================= -->
+
+        <div class="header">
+
+            <h1>
+                Personal Search Engine
+            </h1>
+
+
+            <p>
+                Search your college notes,
+                PDFs and study materials easily.
+            </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+             UPLOAD SECTION
+             ================================================= -->
+
+        <section class="card">
+
+            <h2>
+                Upload College Notes
+            </h2>
+
+
+            <p>
+                Upload your college notes in PDF format.
+            </p>
+
+
+            <form
+                id="uploadForm"
+                enctype="multipart/form-data"
+            >
+
+                <div class="upload-row">
+
+                    <input
+                        type="file"
+                        id="pdfFile"
+                        name="file"
+                        accept=".pdf"
+                    >
+
+
+                    <button
+                        type="submit"
+                        class="primary-button"
+                    >
+                        Upload PDF
+                    </button>
+
+                </div>
+
+
+                <p
+                    id="uploadMessage"
+                    class="message"
+                ></p>
+
+            </form>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SEARCH SECTION
+             ================================================= -->
+
+        <section class="card">
+
+            <h2>
+                Search Your Notes
+            </h2>
+
+
+            <div class="search-row">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Ask something like: What is machine learning?"
+                >
+
+
+                <button
+                    type="button"
+                    id="searchButton"
+                    class="primary-button"
+                >
+                    Search
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             UPLOADED NOTES
+             ================================================= -->
+
+        <section class="card">
+
+            <h2>
+                Uploaded Notes
+            </h2>
+
+
+            <div
+                id="uploadedNotes"
+                class="uploaded-notes"
+            >
+
+                <p>
+                    Loading notes...
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SEARCH RESULTS
+             ================================================= -->
+
+        <section class="card">
+
+            <h2>
+                Search Results
+            </h2>
+
+
+            <div
+                id="searchResults"
+                class="search-results"
+            >
+
+                <p>
+                    Search something to see results.
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+
+    <!-- =================================================
+         JAVASCRIPT
+         ================================================= -->
+
+    <script
+        src="{{ url_for(
+            'static',
+            filename='script.js'
+        ) }}"
+    ></script>
+
+
+</body>
+
+</html>
